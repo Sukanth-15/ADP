@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Enrollment Form</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+  background: linear-gradient(135deg,#f5f5f5,#37288f);
+  font-family: "Roboto", sans-serif;
+}
+
+.form-container{
+  max-width:600px;
+  margin:auto;
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container py-5">
+  <div class="form-container">
+
+    <h2 class="text-center mb-4">Student Enrollment Form</h2>
+
+    <form>
+
+      <div class="mb-3">
+        <label class="form-label">Student Name</label>
+        <input type="text" class="form-control" placeholder="Enter your name">
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Mobile Number</label>
+          <input type="tel" class="form-control" placeholder="Enter mobile number">
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-control" placeholder="Enter email">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Father Name</label>
+          <input type="text" class="form-control" placeholder="Father name">
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Mother Name</label>
+          <input type="text" class="form-control" placeholder="Mother name">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Select Course</label>
+          <select class="form-select">
+            <option selected disabled>Select Course</option>
+            <option>HTML</option>
+            <option>CSS</option>
+            <option>Java</option>
+            <option>Python</option>
+          </select>
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Date of Birth</label>
+          <input type="date" class="form-control">
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label d-block">Gender</label>
+        <div class="d-flex gap-3">
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="gender" id="male">
+            <label class="form-check-label" for="male">Male</label>
+          </div>
+
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="gender" id="female">
+            <label class="form-check-label" for="female">Female</label>
+          </div>
+
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="gender" id="other">
+            <label class="form-check-label" for="other">Other</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label d-block">Select Branch</label>
+        <div class="row">
+          <div class="col-6">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="cse">
+              <label class="form-check-label" for="cse">CSE</label>
+            </div>
+          </div>
+
+          <div class="col-6">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="it">
+              <label class="form-check-label" for="it">IT</label>
+            </div>
+          </div>
+
+          <div class="col-6">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="ece">
+              <label class="form-check-label" for="ece">ECE</label>
+            </div>
+          </div>
+
+          <div class="col-6">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="civil">
+              <label class="form-check-label" for="civil">Civil</label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Address</label>
+        <textarea class="form-control" rows="4" placeholder="Enter address"></textarea>
+      </div>
+
+      <div class="d-flex justify-content-between">
+        <button type="submit" class="btn btn-primary w-50 me-2">Submit</button>
+        <button type="reset" class="btn btn-secondary w-50">Reset</button>
+      </div>
+
+    </form>
+
+  </div>
+</div>
+
+</body>
+</html>
